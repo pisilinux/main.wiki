@@ -39,7 +39,7 @@ You feel attracted now and say that is exactly the right for me, then read on ho
 
 2. Write an E-Mail with an Introducing of yourself and send it to admin@pisilinux.org so we know who will help us.
 
-3. You can contact us when you have a Question or something other,at the slack Chat. For the Chat you need a inviting from a Team Member
+3. You can contact us when you have a Question or something other,at the slack Chat. For the Chat you need a inviting from a Team Member or a other Member
 
 4. As last step can you read here [GitHub Setup](https://github.com/pisilinux/PisiLinux/wiki/Githubsetup) how you must setup the GitHub for the work.
 
