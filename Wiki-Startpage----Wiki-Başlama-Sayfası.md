@@ -2,8 +2,6 @@
 
 Dear Developers,
 
-Sevgili Geliştiriciler,
-
 Please be carefull following issues;
 
 There is no systemd in our project that is why we use "--with-systemdsystemunitdir=no" instead of "--with-systemdsystemunitdir=/lib/systemd/system" when we are configure a package.
@@ -11,7 +9,7 @@ There is no systemd in our project that is why we use "--with-systemdsystemunitd
 When we are configure a package if we use "--libexecdir=", we use it as "--libexecdir=/usr/lib"
 
 
-# Pisi Linux'un ana wiki sitesine hoş geldiniz!
+# Pisi Linux'un main wiki sitesine hoş geldiniz!
 
 Sevgili Geliştiriciler,
 
