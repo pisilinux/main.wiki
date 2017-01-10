@@ -27,4 +27,5 @@ Eğer bunların senin ilgini çektiğini ve tam sana göre olduğunu düşünüy
 
 Son olarak buradan GitHub'ını Pisi Linux için hazır hale getirebileceğine dair talimatlara bu bağlantı üzerinden ulaşabilirsin; [**GitHubSetup**](https://github.com/pisilinux/PisiLinux/wiki/Githubsetup)
 Pisi Linux' a destek sağlamak ve katılmak için yapman tüm şeyler bunlardır.
+
 Seni yakın zamanda yeni bir Pisi Linux Üyesi olarak aramızda görmekten onur duyarız. Tüm gönüllüler için şimdiden "hoşgeldin"lerimizi sunarız :)
