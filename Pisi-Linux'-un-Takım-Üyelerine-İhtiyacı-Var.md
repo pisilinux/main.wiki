@@ -5,6 +5,7 @@ Bilgisayarlarla, özellikle de Linux Sistemleri ile ilgilenmeyi seviyor musun? C
 Öyleyse buna biraz zamanını ayırabileceğine inanıyorum.
 Senin için gereken şeylere sahip olduğumuzu düşünüyorum, bize katıl ve **Pisi Linux** Takımı'nın bir üyesi ol.
 Pisi Linux, eski **Pardus** dağıtımından baz alınarak geliştirilen ve **"PiSi Paketleme Sistemi"**ni kullanan bir **GNU/Linux** dağıtımıdır.
+
 Pisi Linux boş zamanı olan ve kendisine yardım edebilecek üyeler arıyor. Burada herkes takım çalışmasını ve birbirine yardım etmesini çok seviyor.
 Burada senin için uygun olabileceğini düşündüğümüz belirli görevlere sahibiz.
 
