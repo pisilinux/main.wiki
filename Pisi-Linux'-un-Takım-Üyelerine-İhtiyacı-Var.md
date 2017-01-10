@@ -3,6 +3,7 @@
 #### Merhaba. Evet sana diyorum.
 Bilgisayarlarla, özellikle de Linux Sistemleri ile ilgilenmeyi seviyor musun? Canın sıkılıyor ve her gün oyun oynamaktan bunaldın mı?
 Öyleyse buna biraz zamanını ayırabileceğine inanıyorum.
+
 Senin için gereken şeylere sahip olduğumuzu düşünüyorum, bize katıl ve **Pisi Linux** Takımı'nın bir üyesi ol.
 Pisi Linux, eski **Pardus** dağıtımından baz alınarak geliştirilen ve **"PiSi Paketleme Sistemi"**ni kullanan bir **GNU/Linux** dağıtımıdır.
 
