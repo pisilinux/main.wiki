@@ -48,7 +48,7 @@ bu komuttan sonra **YENİ** bir konsole sayfası aç
 
 `sudo docker pull ertugerata/pisi-chroot-farm`
 
-`sudo docker run -v /home/kullanıcı_adı/pisi-2.0:/git -v /home/kullanıcı_adı/pisi-2.0/build:/root -v /var/cache/pisi/archives:/var/cache/pisi/archives -v /var/cache/pisi/packages:/var/cache/pisi/packages -itd ertugerata/pisi-chroot-farm bash`
+`sudo docker run -v /home/kullanıcı_adı/pisi-2.0:/git -v /home/kullanıcı_adı/pisi-2.0/build:/root -v /var/cache/pisi/archives:/var/cache/pisi/archives -v /var/cache/pisi/packages:/var/cache/pisi/packages -itd --security-opt=seccomp:unconfined ertugerata/pisi-chroot-farm bash`
 
 `sudo docker ps`
 
@@ -102,3 +102,21 @@ ile  de silebilirsiniz.
 Artık [Pull-Request](https://github.com/pisilinux/PisiLinux/wiki/How-can-i-make-a-Pull-Request) göndermeye hazırız.
 
 DİKKAT: Sonraki docker kullanımları için, "gelelim docker bağlamaya.." satırından sonrakilerin uygulanması yeterli.
+
+Sonraki kullanımlarda, her seferinde en baştan bunları yapmadan, son kullandığımız konteyniri çalıştırabiliriz.
+
+Aşağıdaki konteynır adı ve numaralar.. vs temsilidir, son kullandığımız konteynır bilgilerimizi bir yere not ederek, aşağıdaki şekilde kullanabiliriz:
+
+`sudo service docker start`
+
+`sudo docker start bf8020f66d7h`
+
+`sudo docker attach latest_contai`
+
+`service dbus start`
+
+`pisi ur`
+
+`pisi up -dvsy --ignore-safety`
+
+`pisi bi /git/main/desktop/kde/games/kpat/pspec.xml -d --ignore-safety`
