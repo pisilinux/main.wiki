@@ -24,7 +24,7 @@ gereken satırlardaki değişiklikleri yap, kaydet:
 f4 konsol aç dolphin ile
 
 
-diff -Nuar a b >qtfix.patch
+`diff -Nuar a b >qtfix.patch`
 
 
 yama hazır...
