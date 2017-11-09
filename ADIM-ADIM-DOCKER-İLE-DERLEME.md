@@ -64,9 +64,9 @@ bu komuttan sonra çıkan konteynır_adı her ne ise ona **dikkat** ederek,
 
 _**derlemeye hazırız.**_
 
-pisi-2.0 klasörümüzdeki **kpat** adlı paketi şöyle derliyoruz:
+pisi-2.0/main/desktop/kde/applications/kpat klasörümüzdeki **kpat** adlı paketi şöyle derliyoruz:
 
-`pisi bi /git/main/desktop/kde/games/kpat/pspec.xml -d --ignore-safety`
+`pisi bi /git/main/desktop/kde/applications/kpat/pspec.xml -d --ignore-safety`
 
 derlediğimiz paketin, runtime dependency lerini anlamak için;
 
@@ -119,4 +119,4 @@ Aşağıdaki konteynır adı ve numaralar.. vs temsilidir, son kullandığımız
 
 `pisi up -dvsy --ignore-safety`
 
-`pisi bi /git/main/desktop/kde/games/kpat/pspec.xml -d --ignore-safety`
+`pisi bi /git/main/desktop/kde/applications/kpat/pspec.xml -d --ignore-safety`
