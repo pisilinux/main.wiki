@@ -46,9 +46,9 @@ konsole aç
 
 bu komuttan sonra **YENİ** bir konsole sayfası aç 
 
-`sudo docker pull ertugerata/pisi-chroot-farm`
+`sudo docker pull safaariman/pisi-chroot:latest`
 
-`sudo docker run -v /home/kullanıcı_adı/pisi-2.0:/git -v /home/kullanıcı_adı/pisi-2.0/build:/root -v /var/cache/pisi/archives:/var/cache/pisi/archives -v /var/cache/pisi/packages:/var/cache/pisi/packages -itd --security-opt=seccomp:unconfined ertugerata/pisi-chroot-farm bash`
+`sudo docker run -v /home/kullanıcı_adı/pisi-2.0:/git -v /home/kullanıcı_adı/pisi-2.0/build:/root -v /var/cache/pisi/archives:/var/cache/pisi/archives -v /var/cache/pisi/packages:/var/cache/pisi/packages -itd --security-opt=seccomp:unconfined safaariman/pisi-chroot:latest bash`
 
 `sudo docker ps`
 
