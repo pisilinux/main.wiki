@@ -16,7 +16,7 @@ sonra   **/home/kullanıcı_adı/**  dizinine     **pisi-2.0**    isminde bir kl
 
 pisi-2.0  bu klasörün içine clone yaptığın main ve core klasörlerini at, **hatta buraya doğrudan clone et**
 
-sonra core dosyasının içine gir
+sonra core klasörünün içine gir
 
 `git remote add upstream git@github.com:pisilinux/core.git`
 
@@ -46,21 +46,21 @@ konsole aç
 
 bu komuttan sonra **YENİ** bir konsole sayfası aç 
 
-`sudo docker pull safaariman/pisi-chroot:latest`
+`sudo docker pull pisilinux/chroot:latest`
 
-`sudo docker run -v /home/kullanıcı_adı/pisi-2.0:/git -v /home/kullanıcı_adı/pisi-2.0/build:/root -v /var/cache/pisi/archives:/var/cache/pisi/archives -v /var/cache/pisi/packages:/var/cache/pisi/packages -itd --security-opt=seccomp:unconfined safaariman/pisi-chroot:latest bash`
+`sudo docker run -v /home/kullanıcı_adı/pisi-2.0:/git -v /home/kullanıcı_adı/pisi-2.0/build:/root -v /var/cache/pisi/archives:/var/cache/pisi/archives -v /var/cache/pisi/packages:/var/cache/pisi/packages -itd --security-opt=seccomp:unconfined pisilinux/chroot:latest bash`
 
 `sudo docker ps`
 
-bu komuttan sonra çıkan konteynır_adı her ne ise ona **dikkat** ederek,
+bu komuttan sonra çıkan konteynır_adı her ne ise (iki kelimelik ve alt çizgilibir isim) ona **dikkat** ederek,
 
 `sudo docker attach konteynır_adı`
 
 `service dbus start`
 
-`pisi ur`
+`pisi ur` (bu komutu çoğu zaman iki kez ard arda vermek gerekebiliyor)
 
-`pisi up -dvsy`
+`pisi up -dvsy --ignore-safety` (bu komutu core paketlerinde önemli bir değişiklik olmamışsa kullanmıyoruz.)
 
 _**derlemeye hazırız.**_
 
@@ -76,28 +76,16 @@ az önce yaptığımız paketi kuruyoruz,
 
 `checkelf -s -x kpat*.pisi`
 
-çıkan rapora göre, runtime deps düzenliyoruz.
+çıkan rapora göre, çalışma bağımlılıklarını (runtime dependency) düzenliyoruz.
+`/home/kullanıcı_adı/pisi-2.0/build/` altında paketler oluşmuştur, kurup test edebilirsiniz.
 
 **bitti.**
 
 DİKKAT:
-Paketin Işleri Bitince, Yeni Pakete Geçmeden, sonradan kurduğumuz dependency leri **temizlemek** için
+Paketin işleri bitince, yeni pakete geçmeden önce, sonradan kurduğumuz dependency leri **temizlemek** için
 
-`pisi hs -t 78`
+`pisi hs -t 85 -y`
 
-çıkarken:
-
-**yeni** bir konsol penceresi açıp,
-
-`sudo docker stop  konteyner-id`
-
-konteyner-id, çalışırken kullandığımız konsol penceresinde var,
-
-hazir durdurmusken,  
-
-`sudo docker rm  konteyner-id`
-
-ile  de silebilirsiniz. 
 
 Artık [Pull-Request](https://github.com/pisilinux/PisiLinux/wiki/How-can-i-make-a-Pull-Request) göndermeye hazırız.
 
@@ -119,4 +107,18 @@ Aşağıdaki konteynır adı ve numaralar.. vs temsilidir, son kullandığımız
 
 `pisi up -dvsy --ignore-safety`
 
-`pisi bi /git/main/desktop/kde/applications/kpat/pspec.xml -d --ignore-safety`
+`pisi bi /git/main/desktop/kde/applications/kpat/pspec.xml -dvy --ignore-safety`
+
+veya çıkarken konteyneri silmek isterseniz:
+
+**yeni** bir konsol penceresi açıp,
+
+`sudo docker stop  konteyner-id`
+
+konteyner-id, çalışırken kullandığımız konsol penceresinde var,
+
+hazir durdurmusken,  
+
+`sudo docker rm  konteyner-id`
+
+kolay gelsin. 
