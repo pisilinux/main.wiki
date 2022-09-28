@@ -65,9 +65,9 @@ Open the Konsole
 
 After this command, open a new Konsole page.
 
-`sudo docker pull safaariman/pisi-chroot:latest`
+`sudo docker pull pisilinux/chroot:latest`
 
-`sudo docker run -v /home/user_name/pisi-2.0:/git -v /home/user_name/pisi-2.0/build:/root -v /var/cache/pisi/archives:/var/cache/pisi/archives -v /var/cache/pisi/packages:/var/cache/pisi/packages -itd safaariman/pisi-chroot:latest bash`
+`sudo docker run -v /home/user_name/pisi-2.0:/git -v /home/user_name/pisi-2.0/build:/root -v /var/cache/pisi/archives:/var/cache/pisi/archives -v /var/cache/pisi/packages:/var/cache/pisi/packages -itd pisilinux/chroot:latest bash`
 
 `sudo docker ps`
 
@@ -79,13 +79,13 @@ After this command, with caring container_name or whatever, paying attention to 
 
 `pisi ur`
 
-`pisi up -dvsy`
+`pisi up -dvsy --ignore-safety`
 
 and we're ready to compile.
 
 Compile the package named kpat in pisi-2.0 folder:
 
-`pisi bi /git/main/desktop/kde/games/kpat/pspec.xml -d --ignore-safety`
+`pisi bi /git/main/desktop/kde/games/kpat/pspec.xml -dvy --ignore-safety`
 
 The packages that we compiled, to figure out runtime dependencies;
 
@@ -101,7 +101,7 @@ Over.
 
 **ATTENTION:** When your packages' jobs done, before the proceeding the new package, to clear dependencies that we installed afterward,
 
-`pisi hs -t 78`
+`pisi hs -t 85`
 
 while exiting:
 
