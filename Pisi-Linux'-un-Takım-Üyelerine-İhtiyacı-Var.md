@@ -23,7 +23,7 @@ Pisi Linux Projesi'nde yer almanın hiç sıkıcı olmadığını göreceksin, k
 Eğer bunların senin ilgini çektiğini ve tam sana göre olduğunu düşünüyorsan, aşağıdaki yönergeleri takip ederek bizimle iletişime geçip katılabilirsin:
 9. İlk olarak, Pisi Linux ile çalışabilmek için bir GitHub hesabı oluşturmalısın, GitHub hesabını bu bağlantı aracılığıyla oluşturabilirsin : [**GitHub**](https://github.com/), ücretsizdir.
 10. Kendini tanıtacak bir e-posta hazırla ve **admin@pisilinux.org** adresine gönder. Böylelikle bize yardım edecek kişiyi tanıyabiliriz.
-11. Bizimle Slack Chat üzerinden iletişime geçebilir, merak ettiğin soruları sorabilir vb. şeyleri yapabilirsin. Slack'e katılmak için takım üyelerimizden davet isteyebilirsin.
+11. Bizimle **[Telegram](https://t.me/Pisi_GNU_Linux)** üzerinden iletişime geçebilir, merak ettiğin soruları sorabilir vb. şeyleri yapabilirsin.
 
 Son olarak buradan GitHub'ını Pisi Linux için hazır hale getirebileceğine dair talimatlara bu bağlantı üzerinden ulaşabilirsin; [**GitHubSetup**](https://github.com/pisilinux/PisiLinux/wiki/Githubsetup)
 Pisi Linux' a destek sağlamak ve katılmak için yapman tüm şeyler bunlardır.
